@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rogerpb21\\Documents\\GitHub\\Hilos_Procesos_rogerp\\act_hilos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{824E07FA-A0E9-46CB-8504-E899FE7B6E22}|act_hilos\\act_hilos.csproj|c:\\users\\rogerpb21\\documents\\github\\hilos_procesos_rogerp\\act_hilos\\act_hilos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{824E07FA-A0E9-46CB-8504-E899FE7B6E22}|act_hilos\\act_hilos.csproj|solutionrelative:act_hilos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rogerpb21\\Documents\\GitHub\\Hilos_Procesos_rogerp\\act_hilos\\act_hilos\\Program.cs",
+              "RelativeDocumentMoniker": "act_hilos\\Program.cs",
+              "ToolTip": "C:\\Users\\rogerpb21\\Documents\\GitHub\\Hilos_Procesos_rogerp\\act_hilos\\act_hilos\\Program.cs",
+              "RelativeToolTip": "act_hilos\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T18:51:30.704Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
