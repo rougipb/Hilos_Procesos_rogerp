@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("act_hilos")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ad131b207cd4df995bb9ab0183a908426df9239e")]
 [assembly: System.Reflection.AssemblyProductAttribute("act_hilos")]
 [assembly: System.Reflection.AssemblyTitleAttribute("act_hilos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
