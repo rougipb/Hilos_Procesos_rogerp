@@ -1,0 +1,17 @@
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\bin\Debug\net10.0\Ejercicio2.exe
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\bin\Debug\net10.0\Ejercicio2.deps.json
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\bin\Debug\net10.0\Ejercicio2.runtimeconfig.json
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\bin\Debug\net10.0\Ejercicio2.runtimeconfig.dev.json
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\bin\Debug\net10.0\Ejercicio2.dll
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\bin\Debug\net10.0\Ejercicio2.pdb
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.AssemblyInfoInputs.cache
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.AssemblyInfo.cs
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.csproj.CoreCompileInputs.cache
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.sourcelink.json
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.dll
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\refint\Ejercicio2.dll
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.pdb
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.genruntimeconfig.cache
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\ref\Ejercicio2.dll
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio2\Ejercicio2\obj\Debug\net10.0\Ejercicio2.csproj.Up2Date
