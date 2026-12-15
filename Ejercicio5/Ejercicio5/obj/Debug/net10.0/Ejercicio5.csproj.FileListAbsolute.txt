@@ -1,0 +1,5 @@
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio5\Ejercicio5\obj\Debug\net10.0\Ejercicio5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio5\Ejercicio5\obj\Debug\net10.0\Ejercicio5.AssemblyInfoInputs.cache
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio5\Ejercicio5\obj\Debug\net10.0\Ejercicio5.AssemblyInfo.cs
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio5\Ejercicio5\obj\Debug\net10.0\Ejercicio5.csproj.CoreCompileInputs.cache
+C:\Users\rogerpb21\Documents\GitHub\Hilos_Procesos_rogerp\Ejercicio5\Ejercicio5\obj\Debug\net10.0\Ejercicio5.sourcelink.json
